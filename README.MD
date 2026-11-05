@@ -34,5 +34,23 @@ Joint click sounds (inside and outside), startup and shutdown sounds, coasting s
 The diesel sound itself is based on recordings by Boris proton2, but is their deep restoration.
 
 
+Credits:
+
+Script:
+General diesel algorithm, traction, thermal model, sectionalization — hellishfire (edwardtheiron)
+
+Digitization, interpolation and extrapolation of traction graphs used in the script; development of smoke logic for positions and startup, variation thereof for different numbers and sound sets; bot logic — IntegralF
+
+Brake implementation, safety systems, testing and successful experiments with the simulation file configuration — byStoune
+
+Audio:
+Search, cutting, processing of samples, creation of sound configs and adjustment of the script part for the needs of the audio framework — IntegralF
+
+Model:
+External model and cab — Boris proton2
+
+Initial assembly of the external model and cab into a single whole — alexei999
+
+
 
 By DepoT Team
